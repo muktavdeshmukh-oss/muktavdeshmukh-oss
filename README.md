@@ -17,14 +17,14 @@ End-to-end merchant analytics project using SQL, Python, and Tableau to analyze 
 
 ---
 
-### 📈 Earned Wage Access (EWA) Onboarding Funnel Analysis
+###  Earned Wage Access (EWA) Onboarding Funnel Analysis
 Product analytics case study analyzing an onboarding funnel to identify user drop-off, conversion bottlenecks, and user progression through the onboarding journey.
 
 **Tech:** SQL • Tableau
 
 ---
 
-## 💼 Professional Experience
+##  Professional Experience
 
 **Visa Inc.** — Data Analyst  
 - Built executive dashboards for business operations, product operations as well as portfolio & finance.
@@ -68,7 +68,7 @@ Product analytics case study analyzing an onboarding funnel to identify user dro
 
 ---
 
-## 📌 Areas of Interest
+##  Areas of Interest
 
 - Product Analytics
 - Business Intelligence
@@ -80,7 +80,7 @@ Product analytics case study analyzing an onboarding funnel to identify user dro
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/mukta6697/
 - 📧 Email: mukta.vdeshmukh@gmail.com
