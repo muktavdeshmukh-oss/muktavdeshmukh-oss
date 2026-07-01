@@ -4,7 +4,7 @@
 
 I'm a Data Analyst with 4+ years of experience transforming complex datasets into actionable business insights. My experience spans product analytics, FinTech analytics, business intelligence, and operations analytics, with a focus on solving business problems through data.
 
-I enjoy working across the entire analytics workflow—from data extraction and statistical analysis to visualization and communicating insights that drive product, operational, and strategic decisions. I'm particularly passionate about leveraging data to improve customer experiences, optimize business performance, and support decision-making in FinTech and technology-driven organizations.
+I enjoy working across the entire analytics workflow, from data extraction and statistical analysis to visualization and communicating insights that drive product, operational, and strategic decisions. I'm particularly passionate about leveraging data to improve customer experiences, optimize business performance, and support decision-making in FinTech and technology-driven organizations.
 
 ---
 
